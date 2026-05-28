@@ -28,3 +28,7 @@ Voor docker gebruikten developers vooral virtueele machines zoals VMware of Virt
 2. Achteraf zal u op een inlog pagina komen waar je kan inloggen of aanmelden
 
 <img width="3500" height="420" alt="Schermafbeelding 2026-05-28 211237" src="https://github.com/user-attachments/assets/afa0d0a1-f297-4410-a0fa-9d16f2499dc4" />
+
+3. Eenmaal dat je bent ingelogt krijgt u het volgende en is docker ready!
+
+<img width="1362" height="768" alt="image" src="https://github.com/user-attachments/assets/901e9ccd-af50-4c22-a638-c0da88a208cc" />
