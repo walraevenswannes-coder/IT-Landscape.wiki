@@ -42,4 +42,11 @@ Voor docker gebruikten developers vooral virtueele machines zoals VMware of Virt
 
 ### Docker stop
 - Stopt een container
+- Ik heb nu geen container aangemaakt maar het commando is dan als volgt: Docker stop mycontainer
 <img width="500" height="166" alt="image" src="https://github.com/user-attachments/assets/c9f379a0-8340-45be-a04c-14f5b38d68d1" />
+
+## Docker rm
+- Verwijdert een container
+- Ik heb nu geen container aangemaakt maar het commando is dan als volgt: Docker rm mycontainer
+<img width="485" height="181" alt="image" src="https://github.com/user-attachments/assets/63f10ffb-4827-433b-82a9-9ca9d7636a92" />
+
