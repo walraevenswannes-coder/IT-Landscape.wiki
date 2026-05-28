@@ -21,7 +21,7 @@ Voor docker gebruikten developers vooral virtueele machines zoals VMware of Virt
 <img width="532" height="381" alt="Schermafbeelding 2026-05-28 205302" src="https://github.com/user-attachments/assets/cf992a44-2aa0-4b6a-89d8-6034fab8ecdc" />
 
 - Docker openen
-. Na het opnieuw opstarten van uw pc moet u de voorwaarden accepteren
+ Na het opnieuw opstarten van uw pc moet u de voorwaarden accepteren
 <img width="1134" height="680" alt="Schermafbeelding 2026-05-28 210228" src="https://github.com/user-attachments/assets/f3fb005d-7e92-4ade-aaba-1bbd62d2cef6" />
 
 
