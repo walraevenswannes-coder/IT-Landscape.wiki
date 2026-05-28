@@ -23,5 +23,7 @@ Voor docker gebruikten developers vooral virtueele machines zoals VMware of Virt
 - Docker openen
 1. Na het opnieuw opstarten van uw pc moet u de voorwaarden accepteren
 <img width="1134" height="680" alt="Schermafbeelding 2026-05-28 210228" src="https://github.com/user-attachments/assets/f3fb005d-7e92-4ade-aaba-1bbd62d2cef6" />
+
 2. Achteraf zal u op een inlog pagina komen waar je kan inloggen of aanmelden
+
 <img width="3500" height="420" alt="Schermafbeelding 2026-05-28 211237" src="https://github.com/user-attachments/assets/afa0d0a1-f297-4410-a0fa-9d16f2499dc4" />
