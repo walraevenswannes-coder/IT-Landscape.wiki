@@ -12,23 +12,23 @@ Voor docker gebruikten developers vooral virtueele machines zoals VMware of Virt
 2. Download het installatie bestand
 3. Zorg dat WSL2 actief is op Windows (docker vraagt dit automatisch)
 <img width="3500" height="450" alt="Schermafbeelding 2026-05-28 204942" src="https://github.com/user-attachments/assets/a48366fb-00f0-4be6-9815-29f3e7ff6f3e" style="margin: 20px 0;" />
-- Installeer Docker
+## -Installeer Docker
 
-1. Slaag het bestand op
-2. Na opslaan dubbelklik op het net geinstalleerde bestand en wacht tot het opent.
-3. Controlleer of de WSL2 integratie aanstaat(Windows), als dat zo is klikt u op ok.
-4. LET OP! Na de installatie kan het zijn dat u uw pc opnieuw zal moeten opstarten.
+### 1. Slaag het bestand op
+### 2. Na opslaan dubbelklik op het net geinstalleerde bestand en wacht tot het opent.
+### 3. Controlleer of de WSL2 integratie aanstaat(Windows), als dat zo is klikt u op ok.
+### 4. LET OP! Na de installatie kan het zijn dat u uw pc opnieuw zal moeten opstarten.
 <img width="532" height="381" alt="Schermafbeelding 2026-05-28 205302" src="https://github.com/user-attachments/assets/cf992a44-2aa0-4b6a-89d8-6034fab8ecdc" />
 
-- Docker openen
-1. Na het opnieuw opstarten van uw pc moet u de voorwaarden accepteren
+## -Docker openen
+### 1. Na het opnieuw opstarten van uw pc moet u de voorwaarden accepteren
 <img width="1134" height="680" alt="Schermafbeelding 2026-05-28 210228" src="https://github.com/user-attachments/assets/f3fb005d-7e92-4ade-aaba-1bbd62d2cef6" />
 
 
-2. Achteraf zal u op een inlog pagina komen waar je kan inloggen of aanmelden
+### 2. Achteraf zal u op een inlog pagina komen waar je kan inloggen of aanmelden
 
 <img width="3500" height="420" alt="Schermafbeelding 2026-05-28 211237" src="https://github.com/user-attachments/assets/afa0d0a1-f297-4410-a0fa-9d16f2499dc4" />
 
-3. Eenmaal dat je bent ingelogt krijgt u het volgende en is docker ready!
+### 3. Eenmaal dat je bent ingelogt krijgt u het volgende en is docker ready!
 
 <img width="1362" height="768" alt="image" src="https://github.com/user-attachments/assets/901e9ccd-af50-4c22-a638-c0da88a208cc" />
