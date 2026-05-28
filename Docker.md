@@ -6,3 +6,5 @@ Docker is een platform waarmee je apps kunt laten runnen in containers, zo een c
 - Portabiliteit: Draait op Windows, macOS, Linux, servers, cloud enz.
 ## Historische Context
 Voor docker gebruikten developers vooral virtueele machines zoals VMware of VirtialBox. VM's waren vaak zwaar en traag. Docker introduceerde in 2013 lichte containers gebaseerd op Linux namespaces en cgroups. Dit was zo een ophef voor developers in qua werk en tot de dag van vandaag is Docker nog steeds de standaard voor moderne softwereontwikkeling (DevOps, CI/CD en cloud‑deployments). 
+## Instalatie-instructies
+- Download de officieele docker app voor jouw passende OS via deze link: https://www.docker.com/products/docker-desktop
