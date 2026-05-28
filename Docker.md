@@ -37,7 +37,8 @@ Voor docker gebruikten developers vooral virtueele machines zoals VMware of Virt
 ## Basis commando's
 ### Docker ps
 - Toont welke containers er allemaal actief zijn.
-<img width="1110" height="620" alt="image" src="https://github.com/user-attachments/assets/c0c9c567-59af-42ab-8e0e-1962cc113c9b" />
+<img width="815" height="212" alt="Schermafbeelding 2026-05-28 215536" src="https://github.com/user-attachments/assets/f4ed600f-01a8-49a4-a3e2-5c28c33eb5d9" />
+
 
 ### Docker stop
 - Stopt een container
