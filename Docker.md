@@ -11,7 +11,7 @@ Voor docker gebruikten developers vooral virtueele machines zoals VMware of Virt
 1. Kies Windows, Linux of macOS
 2. Download het installatie bestand
 3. Zorg dat WSL2 actief is op Windows (docker vraagt dit automatisch)
-<img width="3500" height="450" alt="Schermafbeelding 2026-05-28 204942" src="https://github.com/user-attachments/assets/a48366fb-00f0-4be6-9815-29f3e7ff6f3e" />
+<img width="3500" height="450" alt="Schermafbeelding 2026-05-28 204942" src="https://github.com/user-attachments/assets/a48366fb-00f0-4be6-9815-29f3e7ff6f3e" style="margin: 20px 0;" />
 - Installeer Docker
 
 1. Slaag het bestand op
