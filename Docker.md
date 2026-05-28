@@ -33,3 +33,12 @@ Voor docker gebruikten developers vooral virtueele machines zoals VMware of Virt
 ### 3. Eenmaal dat je bent ingelogt krijgt u het volgende en is docker ready!
 
 <img width="1362" height="768" alt="image" src="https://github.com/user-attachments/assets/901e9ccd-af50-4c22-a638-c0da88a208cc" />
+
+## Basis commando's
+### Docker ps
+- Toont welke containers er allemaal actief zijn.
+<img width="1110" height="620" alt="image" src="https://github.com/user-attachments/assets/c0c9c567-59af-42ab-8e0e-1962cc113c9b" />
+
+### Docker stop
+- Stopt een container
+<img width="500" height="166" alt="image" src="https://github.com/user-attachments/assets/c9f379a0-8340-45be-a04c-14f5b38d68d1" />
