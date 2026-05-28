@@ -17,6 +17,12 @@ Voor docker gebruikten developers vooral virtueele machines zoals VMware of Virt
 1. Slaag het bestand op
 2. Na opslaan dubbelklik op het net geinstalleerde bestand en wacht tot het opent.
 3. Controlleer of de WSL2 integratie aanstaat(Windows), als dat zo is klikt u op ok.
+4. LET OP! Na de installatie kan het zijn dat u uw pc opnieuw zal moeten opstarten.
 <img width="532" height="381" alt="Schermafbeelding 2026-05-28 205302" src="https://github.com/user-attachments/assets/cf992a44-2aa0-4b6a-89d8-6034fab8ecdc" />
+
+- Docker openen
+. Na het opnieuw opstarten van uw pc moet u de voorwaarden accepteren
+<img width="1134" height="680" alt="Schermafbeelding 2026-05-28 210228" src="https://github.com/user-attachments/assets/f3fb005d-7e92-4ade-aaba-1bbd62d2cef6" />
+
 
 
