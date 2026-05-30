@@ -55,15 +55,15 @@ Een dockerfile is een tekstbestand dat uitlegt hoe een docker image word gebouwt
 Het bevat FROM,COPY,RUN enz.
 <img width="656" height="587" alt="image" src="https://github.com/user-attachments/assets/fe9bdecc-2def-49db-bb31-3485acdf4490" />
 
-## FROM: start met een lichtgewicht Node‑image
+## #1_FROM: start met een lichtgewicht Node‑image
 
-## WORKDIR: alle volgende commando’s gebeuren in /app
+## #2_WORKDIR: alle volgende commando’s gebeuren in /app
 
-## COPY: kopieert bestanden naar de container
+## #3_COPY: kopieert bestanden naar de container
 
-## RUN: voert commando’s uit tijdens build
+## #4_RUN: voert commando’s uit tijdens build
 
-## EXPOSE: documenteert welke poort gebruikt wordt
+## #5_EXPOSE: documenteert welke poort gebruikt wordt
 
-## CMD: start de applicatie wanneer de container draait
+## #6_CMD: start de applicatie wanneer de container draait
 
