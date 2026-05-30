@@ -67,3 +67,14 @@ Het bevat FROM,COPY,RUN enz.
 
 ## #6_CMD: start de applicatie wanneer de container draait
 
+# Docker Compose
+## Wat is docker compose
+Docker Compose is 1 commando dat je meerde containers tegelijk laat beheren via 1 YAML-bestand.
+Dit is ideaal voor apps met een backend, database en cache.
+
+# Waarom Docker Compose?
+- 1 commando start alle services
+- Je definieert netwerken, volumes en environment variabelen
+- Het is perfect voor development en testen.
+- Het is minder gevoelig dan docker run commandos
+
