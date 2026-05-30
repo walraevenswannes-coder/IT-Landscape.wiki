@@ -69,12 +69,22 @@ Het bevat FROM,COPY,RUN enz.
 
 # Docker Compose
 ## Wat is docker compose
-Docker Compose is 1 commando dat je meerde containers tegelijk laat beheren via 1 YAML-bestand.
-Dit is ideaal voor apps met een backend, database en cache.
+Met Docker Compose start je met één enkel commando meerdere containers tegelijkertijd op, beheer je ze en stop je ze. Niet meer elke container afzonderlijk configureren met losse docker run‑commandos, maar in één YAML‑bestand beschrijven hoe jouw complete app omgeving eruitziet.
 
 # Waarom Docker Compose?
-- 1 commando start alle services
+- één commando start alle services
 - Je definieert netwerken, volumes en environment variabelen
 - Het is perfect voor development en testen.
 - Het is minder gevoelig dan docker run commandos
 
+<img width="655" height="585" alt="image" src="https://github.com/user-attachments/assets/ecfc8888-5d0a-4626-ba02-5a6583938ba2" />
+## Web-service
+- Bouwt een image via een Dockerfile
+- Draait op poort 1070
+- Wacht tot wanneer de database klaar is
+## db Service
+- Gebruikt een officieele MYSQL image
+- Maakt database en wachtwoord aan in dit geval: geheimpassword
+- Gaat databewaren in volume
+## Volume dbdata 
+- Zorgt ervoor dat mijn MySQL data blijft bestaan
