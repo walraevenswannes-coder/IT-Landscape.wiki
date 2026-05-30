@@ -78,6 +78,7 @@ Met Docker Compose start je met één enkel commando meerdere containers tegelij
 - Het is minder gevoelig dan docker run commandos
 
 <img width="655" height="585" alt="image" src="https://github.com/user-attachments/assets/ecfc8888-5d0a-4626-ba02-5a6583938ba2" />
+
 ## Web-service
 - Bouwt een image via een Dockerfile
 - Draait op poort 1070
