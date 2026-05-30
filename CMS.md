@@ -7,8 +7,7 @@ Wordpress is een content management system (CMS) waardat je websites kunt bouwen
 - Duizende gratis thema's en plugins
 - Ideaal voor het bouwen van een persoonlijke cv website
 ## Belangerijke concepten wordpress
-Editor: Gutenberg block editor
-
+- Editor: Gutenberg block editor
 - Programmeertaal: PHP
 - Database: MySQL of MariaDB
 - Plugins: uitbreidingen zoals contactformulieren, SEO‑tools, caching
