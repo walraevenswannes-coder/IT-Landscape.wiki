@@ -17,3 +17,14 @@ Wordpress is een content management system (CMS) waardat je websites kunt bouwen
 - The Walt Disney Company
 - Sony Music
 - BBC America
+
+## Opstart-instructies
+Ik heb de opstart instructies gedaan in een video: https://youtu.be/2FOzc0Wcc8U
+### Bronnen / hulp
+
+- Officiële WordPress Docker image:
+  https://hub.docker.com/_/wordpress
+- WordPress documentatie:
+  https://wordpress.org/support/
+- Docker Compose documentatie:
+  https://docs.docker.com/compose/
