@@ -44,6 +44,8 @@ MongoDB draait in een docker container, dus het beheer gebeurt via makkelijke Do
 ## Persistente opslag
 Door docker volumes blijft je data bestaan, zelfs al wordt je container verwijderdt.
 
+***
+
 - **/data/db is de officiele datamap van MongoDB**
 
 Hier bewaart MongoDB al zijn databases, collecties en documenten.
