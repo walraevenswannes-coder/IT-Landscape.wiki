@@ -33,4 +33,4 @@ https://youtu.be/tfn_TjBC68c
 MongoDB draait in een docker container, dus het beheer gebeurt via makkelijke Docker en MongoDb commando's. Hieronder staan een paar handige commando's die je nodig hebt om MongoDB te beheren tijdens development.
 ### Acties
 - Containerstatus controleren : docker ps
-- Logs bekijken (dit is mijn container naam maar kan anders zijn in jouw geval mongodb-mongo-1) : docker logs mongodb-mongo-1
+- Logs bekijken : docker logs {container-naam}
