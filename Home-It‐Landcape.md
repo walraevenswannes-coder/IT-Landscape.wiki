@@ -5,6 +5,6 @@ Deze documentatie bundelt alle informatie rond Docker, Databanken en CMS‑syste
 
 ## Wat kan je hier vinden
 
-- Docker - containers, images, volumes, beheer
+- Docker – containers, images, volumes, beheer
 - Databanken – MongoDB, Mongo Express, beheer
 - CMS – WordPress installatie & configuratie
