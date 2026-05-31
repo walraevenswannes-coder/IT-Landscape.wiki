@@ -46,14 +46,14 @@ Door docker volumes blijft je data bestaan, zelfs al wordt je container verwijde
 - **/data/db is de officiele datamap van MongoDB  **
 Hier bewaart MongoDB al zijn databases, collecties en documenten.
 
-- **Het volume mongo-data bewaart deze map buiten de container ** 
+- **Het volume mongo-data bewaart deze map buiten de container **
 Hierdoor blijft de data bestaan, zelfs als de container opnieuw wordt aangemaakt.
 
-- **Data blijft behouden na docker compose down ** 
+- **Data blijft behouden na docker compose down **
 Alleen de container wordt verwijderd, niet het volume.
 
-- **Volumes maken development veiliger**  
+- **Volumes maken development veiliger**
 Je verliest geen data bij updates, crashes of herstarts.
 
-- **Volume wordt automatisch opnieuw gekoppeld bij docker compose up**  
+- **Volume wordt automatisch opnieuw gekoppeld bij docker compose up**
 MongoDB start verder met dezelfde data als voordien.
