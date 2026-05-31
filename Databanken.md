@@ -9,7 +9,9 @@ Mongodb is een NoSQL document database die data opslaat in JSON-achtige bestande
 ## Voordelen van MongoDB
 - Flexibele datastructuur
 - Schaalbaarheid
+
 ### MongoDB ondersteunt:
-Sharding → horizontaal schalen over meerdere servers
-Replica sets → automatische failover en hoge beschikbaarheid
-Dit maakt MongoDB ideaal voor grote applicaties.
+
+- Sharding → horizontaal schalen over meerdere servers
+- Replica sets → automatische failover en hoge beschikbaarheid
+- Dit maakt MongoDB ideaal voor grote applicaties.
