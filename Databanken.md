@@ -39,3 +39,5 @@ MongoDB draait in een docker container, dus het beheer gebeurt via makkelijke Do
 2. docker start {container-naam}
 3. docker restart {container-naam}
 - **MongoDB shell openen** : docker exec -it {container-naam} mongosh -u {username} -p {password}
+- **Back‑up maken** : docker exec {container-naam} mongodump --out /data/db/backup
+- **Back‑up terugzetten** : docker exec {container-naam} mongorestore /data/db/backup
