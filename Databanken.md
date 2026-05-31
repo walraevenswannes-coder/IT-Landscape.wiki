@@ -41,3 +41,19 @@ MongoDB draait in een docker container, dus het beheer gebeurt via makkelijke Do
 - **MongoDB shell openen** : docker exec -it {container-naam} mongosh -u {username} -p {password}
 - **Back‑up maken** : docker exec {container-naam} mongodump --out /data/db/backup
 - **Back‑up terugzetten** : docker exec {container-naam} mongorestore /data/db/backup
+## Persistente opslag
+Door docker volumes blijft je data bestaan, zelfs al wordt je container verwijderdt.
+- /data/db is de officiële datamap van MongoDB  
+Hier bewaart MongoDB al zijn databases, collecties en documenten.
+
+- Het volume mongo-data bewaart deze map buiten de container  
+Hierdoor blijft de data bestaan, zelfs als de container opnieuw wordt aangemaakt.
+
+- Data blijft behouden na docker compose down  
+Alleen de container wordt verwijderd, niet het volume.
+
+- Volumes maken development veiliger  
+Je verliest geen data bij updates, crashes of herstarts.
+
+- Volume wordt automatisch opnieuw gekoppeld bij docker compose up  
+MongoDB start verder met dezelfde data als voordien.
