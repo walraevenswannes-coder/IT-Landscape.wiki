@@ -24,3 +24,7 @@ Mongodb is een NoSQL document database die data opslaat in JSON-achtige bestande
 1. databases beheren
 2. documenten bekijken
 3. collecties aanmaken
+
+## Installatie
+Ik toon deze installatie instructies aan de hand van een video
+https://youtu.be/tfn_TjBC68c
