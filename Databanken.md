@@ -10,9 +10,9 @@ Mongodb is een NoSQL document database die data opslaat in JSON-achtige bestande
 - Flexibele datastructuur
 - Schaalbaarheid:
 
-Sharding = horizontaal schalen over meerdere servers
+1. Sharding = horizontaal schalen over meerdere servers
 
-Replica sets = automatische failover en hoge beschikbaarheid
+2. Replica sets = automatische failover en hoge beschikbaarheid
 
 - MongoDB is geoptimaliseerd voor:
 1. snelle reads
