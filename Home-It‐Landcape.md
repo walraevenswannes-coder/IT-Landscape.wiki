@@ -7,4 +7,4 @@ Deze documentatie bundelt alle informatie rond Docker, Databanken en CMS‑syste
 
 - [Docker](https://github.com/walraevenswannes-coder/IT-Landscape/wiki/Docker) – containers, images, volumes, beheer
 - [Databanken](https://github.com/walraevenswannes-coder/IT-Landscape/wiki/Databanken) – MongoDB, Mongo Express, beheer
-- CMS – WordPress installatie & configuratie
+- [CMS](https://github.com/walraevenswannes-coder/IT-Landscape/wiki/CMS) – WordPress installatie & configuratie
