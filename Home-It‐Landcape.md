@@ -2,3 +2,9 @@
 
 # Welcome bij de IT-Landscape wiki!
 Deze documentatie bundelt alle informatie rond Docker, Databanken en CMS‑systemen (CI/CD nog niet).
+
+## Wat kan je hier vinden
+
+- Docker – containers, images, volumes, beheer
+- Databanken – MongoDB, Mongo Express, beheer
+- CMS – WordPress installatie & configuratie
