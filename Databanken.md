@@ -19,3 +19,8 @@ Replica sets = automatische failover en hoge beschikbaarheid
 2. snelle writes
 3. grote datasets
 4. real‑time data
+
+- Makkelijk te gebruiken
+1. databases beheren
+2. documenten bekijken
+3. collecties aanmaken
