@@ -34,6 +34,7 @@ MongoDB draait in een docker container, dus het beheer gebeurt via makkelijke Do
 ### Acties
 - Containerstatus controleren : docker ps
 - Logs bekijken : docker logs {container-naam}
-- Container stoppen / starten / herstarten : docker stop mongodb-mongo-1
-                                             docker start mongodb-mongo-1
-                                             docker restart mongodb-mongo-1
+- Container stoppen / starten / herstarten : 
+1. docker stop mongodb-mongo-1
+2. docker start mongodb-mongo-1
+3. docker restart mongodb-mongo-1
